@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lucas Galera Portfólio</title>
+<meta name="description" content="Lucas Faria Galera, economista. Dados, finanças e processos: SQL, Python, Power BI e Excel aplicados a contratos, vendas e crédito. Projeto rotzx, atlas do comércio exterior brasileiro.">
+<meta property="og:title" content="Lucas Galera Portfólio">
+<meta property="og:description" content="Economista · Dados, finanças e processos. Projeto rotzx, experiência e contato.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lcgalera.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<style>
+:root{
+  --bg:#F3F0E8; --surface:#FAF8F3; --ink:#222721; --ink-2:#464C45; --muted:#676B62;
+  --rule:#D8D4C9; --rule-2:#BDB8AB; --accent:#385344; --accent-ink:#2C4436; --ochre:#A16D2F;
+  --sel-bg:#E3E9E1; --hover:#ECE9E0; --on-accent:#FAF8F3;
+  --serif:"Newsreader","Iowan Old Style",Georgia,serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#151916; --surface:#1C211D; --ink:#E9E6DE; --ink-2:#C3C2B8; --muted:#9C9D93;
+  --rule:#343A34; --rule-2:#4A514A; --accent:#8DBA9F; --accent-ink:#A9D0B8; --ochre:#D7A465;
+  --sel-bg:#26302A; --hover:#222823; --on-accent:#151916; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#151916; --surface:#1C211D; --ink:#E9E6DE; --ink-2:#C3C2B8; --muted:#9C9D93;
+  --rule:#343A34; --rule-2:#4A514A; --accent:#8DBA9F; --accent-ink:#A9D0B8; --ochre:#D7A465;
+  --sel-bg:#26302A; --hover:#222823; --on-accent:#151916; color-scheme:dark}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+img{max-width:100%}
+html[lang="pt"] .en,html[lang="en"] .pt{display:none!important}
+a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+.wrap{max-width:860px;margin:0 auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;text-wrap:balance;margin:0;color:var(--ink)}
+p{margin:0 0 12px}
+ul{margin:0;padding:0;list-style:none}
+.num{font-variant-numeric:tabular-nums}
+
+/* cabeçalho */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--rule);margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)))}
+header.top .in{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:10px max(16px,env(safe-area-inset-left,0px));flex-wrap:wrap}
+.brand{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{font-size:14px;color:var(--ink-2);text-decoration:none;padding:6px 10px;border-radius:4px}
+nav a:hover{background:var(--hover);color:var(--ink)}
+.ctl{display:flex;gap:6px}
+.btn{font:500 13px var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--rule-2);border-radius:4px;padding:5px 10px;cursor:pointer;min-height:32px}
+.btn:hover{background:var(--hover)}
+.btn[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+
+/* abertura */
+.hero{padding:56px 0 40px;border-bottom:1px solid var(--rule)}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:14px}
+.hero h1{font-size:clamp(38px,7vw,60px);line-height:1.04;letter-spacing:-.01em;margin-bottom:18px}
+.lede{font-family:var(--serif);font-size:clamp(19px,2.6vw,23px);line-height:1.5;color:var(--ink-2);max-width:40em;margin-bottom:24px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.link{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--rule-2);padding:8px 14px;border-radius:4px}
+.link:hover{background:var(--hover);color:var(--ink)}
+.link.main{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.link.main:hover{background:var(--accent-ink);color:var(--on-accent)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:1px solid var(--rule)}
+.facts div{padding:14px 16px 4px 0}
+.facts dt{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.facts dd{margin:0;font-size:15px;color:var(--ink)}
+dl{margin:0}
+
+/* seções */
+section{padding:48px 0;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.sec-h{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.sec-h h2{font-size:30px;line-height:1.15}
+.sec-h .sub{font-size:14px;color:var(--muted)}
+.prose{max-width:42em;color:var(--ink-2)}
+
+/* experiência */
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:20px 0;border-top:1px solid var(--rule)}
+.job:first-of-type{border-top:0;padding-top:0}
+.when{font-size:13px;color:var(--muted);padding-top:4px;font-variant-numeric:tabular-nums}
+.job h3{font-size:20px;line-height:1.3}
+.org{font-size:14px;color:var(--accent-ink);font-weight:500;margin:2px 0 8px}
+.job ul li{position:relative;padding-left:16px;margin-bottom:6px;color:var(--ink-2);font-size:15px}
+.job ul li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:1px;background:var(--rule-2);border-top:1px solid var(--ochre)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ochre);border:1px solid var(--rule-2);border-radius:3px;padding:1px 6px;margin-left:8px;vertical-align:2px;font-weight:500}
+
+/* projeto */
+.proj{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:28px}
+.proj h3{font-size:34px;margin-bottom:4px}
+.proj .q{font-family:var(--serif);font-size:20px;color:var(--ink-2);margin-bottom:20px;max-width:34em}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;margin:26px 0}
+.cols h4{font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.cols li{font-size:15px;color:var(--ink-2);margin-bottom:8px;padding-left:14px;position:relative}
+.cols li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:1px;border-top:1px solid var(--ochre)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:6px}
+.rule{border-left:2px solid var(--accent);padding:2px 0 2px 14px;font-size:14.5px;color:var(--ink-2)}
+.rule b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.chip{font-size:13px;background:var(--sel-bg);color:var(--accent-ink);padding:3px 10px;border-radius:999px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:22px 0}
+.metrics div{padding:14px 12px 12px 0}
+.metrics b{display:block;font:500 28px/1.1 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums}
+.metrics span{font-size:13px;color:var(--muted)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.skills h3{font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.skills .chips{display:flex;flex-wrap:wrap;gap:6px}
+.skills .chip{background:var(--surface);color:var(--ink);border:1px solid var(--rule)}
+
+/* formação */
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 32px}
+.edu h3{font-size:18px;margin-bottom:2px}
+.edu p{font-size:14.5px;color:var(--ink-2);margin:0 0 2px}
+.edu .y{font-size:13px;color:var(--muted)}
+
+/* contato */
+.contact{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center}
+.addr{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;background:var(--surface);border:1px solid var(--rule);padding:6px 10px;border-radius:4px;user-select:all}
+footer{font-size:13px;color:var(--muted);padding-top:24px;border-top:1px solid var(--rule)}
+
+@media (max-width:640px){
+  .job{grid-template-columns:1fr;gap:2px}
+  .when{padding-top:0}
+  .proj{padding:20px 16px}
+  section{padding:36px 0}
+  header.top .in{gap:8px}
+  nav{order:3;width:100%;margin-left:-10px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== movimento ===== */
+.progress{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--ochre));z-index:40}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:10px;right:10px;bottom:2px;height:2px;background:var(--ochre);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+nav a.on{color:var(--ink)}
+nav a.on::after,nav a:hover::after{transform:scaleX(1)}
+.hero{position:relative;overflow:hidden}
+.hero>*:not(canvas){position:relative;z-index:1}
+#globe{position:absolute;z-index:0;right:-40px;top:8px;width:min(48vw,400px);height:min(48vw,400px);pointer-events:none;opacity:.95}
+@media (min-width:761px){.hero .lede{max-width:min(27em,64%)}.hero .rot{max-width:60%}}
+@media (max-width:760px){#globe{width:300px;height:300px;right:-110px;top:-10px;opacity:.4}}
+.hero .eyebrow,.hero h1,.hero .lede,.hero .rot,.hero .links,.hero .facts{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.08s}.hero .lede{animation-delay:.18s}.hero .rot{animation-delay:.26s}.hero .links{animation-delay:.34s}.hero .facts{animation-delay:.44s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.rot{font-size:15px;color:var(--muted);margin:-8px 0 24px;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+.rot .w{display:inline-block;min-width:7.5em;color:var(--accent-ink);font-weight:600;border-bottom:1px solid var(--ochre);transition:opacity .35s,transform .35s}
+.rot .w.out{opacity:0;transform:translateY(-6px)}
+.rot .dot{width:8px;height:8px;border-radius:50%;background:var(--ochre);align-self:center;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ochre) 55%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+.js .rv{opacity:.001;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.link,.btn,.chip,.rule,.job,.edu>div{transition:transform .2s ease,background .2s,border-color .2s,box-shadow .2s}
+.link:hover,.btn:hover{transform:translateY(-2px)}
+.link.main:hover{box-shadow:0 6px 16px -6px var(--accent)}
+.chip:hover{transform:translateY(-2px);border-color:var(--accent)}
+.rule:hover{border-left-width:5px;padding-left:11px}
+.job{position:relative}
+.job .when::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--rule-2);margin-right:8px;transition:background .3s,transform .3s}
+.job.in .when::before{background:var(--ochre)}
+.job:first-of-type .when::before{animation:pulse 2s ease-out infinite;background:var(--ochre)}
+.job:hover h3{color:var(--accent-ink)}
+.proj{transition:box-shadow .3s,border-color .3s}
+.proj:hover{border-color:var(--rule-2);box-shadow:0 16px 40px -24px rgba(0,0,0,.35)}
+.metrics b{transition:color .3s}
+.metrics div:hover b{color:var(--accent-ink)}
+@media (prefers-reduced-motion:reduce){
+  .hero *,.js .rv{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" id="prog" aria-hidden="true"></div>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#topo">Lucas Galera</a>
+    <nav aria-label="Seções">
+      <a href="#projeto"><span class="pt">Projeto</span><span class="en">Project</span></a>
+      <a href="#experiencia"><span class="pt">Experiência</span><span class="en">Experience</span></a>
+      <a href="#competencias"><span class="pt">Competências</span><span class="en">Skills</span></a>
+      <a href="#formacao"><span class="pt">Formação</span><span class="en">Education</span></a>
+      <a href="#contato"><span class="pt">Contato</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="ctl">
+      <button class="btn" id="lang-pt" aria-pressed="true">PT</button>
+      <button class="btn" id="lang-en" aria-pressed="false">EN</button>
+      <button class="btn" id="theme" aria-label="Alternar tema / Toggle theme">◐</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="topo">
+
+<div class="hero">
+  <canvas id="globe" aria-hidden="true"></canvas>
+  <div class="eyebrow"><span class="pt">Economista · Dados, finanças e processos</span><span class="en">Economist · Data, finance and processes</span></div>
+  <h1>Lucas Faria Galera</h1>
+  <p class="lede">
+    <span class="pt">Mais de 5 anos transformando contratos, vendas e crédito em números rastreáveis. Hoje concilio volumes contratados e realizados com concessionárias de energia de todo o país. Quero levar esse olhar para BI, FP&amp;A ou inteligência comercial.</span>
+    <span class="en">Over 5 years turning contracts, sales and credit into traceable numbers. Today I reconcile contracted and actual volumes with energy utilities nationwide. I want to bring that approach to BI, FP&amp;A or commercial intelligence.</span>
+  </p>
+  <p class="rot" aria-hidden="true">
+    <span class="dot"></span>
+    <span class="pt">Eu transformo</span><span class="en">I turn</span>
+    <span class="w" id="rotw">contratos</span>
+    <span class="pt">em números rastreáveis.</span><span class="en">into traceable numbers.</span>
+  </p>
+  <div class="links">
+    <a class="link main" href="https://lcgalera.github.io/rotzx/" target="_blank" rel="noopener"><span class="pt">Ver o atlas rotzx ↗</span><span class="en">Open the rotzx atlas ↗</span></a>
+    <a class="link" href="https://www.linkedin.com/in/lucasfgalera" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="link" href="https://github.com/lcgalera" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <dl class="facts">
+    <div><dt><span class="pt">Hoje</span><span class="en">Now</span></dt><dd><span class="pt">Analista de Contratos Pleno, Maurizio &amp; CIA</span><span class="en">Mid-level Contracts Analyst, Maurizio &amp; CIA</span></dd></div>
+    <div><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>SQL · Python · Power BI · Excel</dd></div>
+    <div><dt><span class="pt">Idiomas</span><span class="en">Languages</span></dt><dd><span class="pt">Inglês fluente · Espanhol A2</span><span class="en">English fluent · Spanish A2</span></dd></div>
+    <div><dt><span class="pt">Base</span><span class="en">Based in</span></dt><dd>Guarulhos, SP</dd></div>
+  </dl>
+</div>
+
+<section id="projeto">
+  <div class="sec-h"><h2><span class="pt">Projeto: rotzx</span><span class="en">Project: rotzx</span></h2><span class="sub"><span class="pt">dados públicos, de ponta a ponta</span><span class="en">public data, end to end</span></span></div>
+
+  <div class="proj">
+    <h3>rotzx</h3>
+    <p class="q">
+      <span class="pt">Atlas do comércio exterior brasileiro: com quem o Brasil compra e vende, o quê, e como isso mudou desde 1997.</span>
+      <span class="en">An atlas of Brazilian foreign trade: who Brazil buys from and sells to, what, and how that has changed since 1997.</span>
+    </p>
+    <p class="prose">
+      <span class="pt">Construí o projeto inteiro: coleta em fontes abertas, tratamento em Python, publicação automática e uma interface com globo 3D, rankings, comparação entre dois parceiros e exportação de gráficos e dados. Cada número mostra a fonte e o ano. Dado ausente aparece como “sem registro”, nunca como zero.</span>
+      <span class="en">I built the whole thing: collection from open sources, processing in Python, automated publishing and an interface with a 3D globe, rankings, a two-partner comparison and chart and data export. Every number shows its source and year. Missing data appears as “no record”, never as zero.</span>
+    </p>
+
+    <div class="metrics">
+      <div><b class="num" data-from="1997" data-to="1997" data-year="2025">1997–2025</b><span class="pt">série histórica</span><span class="en">time series</span></div>
+      <div><b class="num" data-count="5">5</b><span class="pt">fontes de dados abertos</span><span class="en">open data sources</span></div>
+      <div><b class="num" data-count="83">83</b><span class="pt">decisões registradas (D1–D83)</span><span class="en">logged decisions (D1–D83)</span></div>
+      <div><b class="num">v1.0.0</b><span class="pt">no ar no GitHub Pages</span><span class="en">live on GitHub Pages</span></div>
+    </div>
+
+    <div class="cols">
+      <div>
+        <h4><span class="pt">O que o atlas faz</span><span class="en">What the atlas does</span></h4>
+        <ul>
+          <li><span class="pt">Globo e rankings de exportação, importação, corrente de comércio e mudança de participação em p.p.</span><span class="en">Globe and rankings for exports, imports, total trade and change in share in p.p.</span></li>
+          <li><span class="pt">Explorador por produto (SH4): destinos e origens ano a ano</span><span class="en">Product explorer (HS4): destinations and origins year by year</span></li>
+          <li><span class="pt">Comparação de dois parceiros com contexto: votos na ONU, disputas na OMC, conflitos e ficha econômica</span><span class="en">Two-partner comparison with context: UN votes, WTO disputes, conflicts and economic profile</span></li>
+          <li><span class="pt">PNG de cada gráfico, CSV dos dados, link com o estado completo e código para incorporar</span><span class="en">PNG of each chart, CSV of the data, a link that keeps the full state and embed code</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span class="pt">Fontes</span><span class="en">Sources</span></h4>
+        <ul>
+          <li>Comex Stat (MDIC)</li>
+          <li><span class="pt">Harvard Dataverse (votos na ONU)</span><span class="en">Harvard Dataverse (UN votes)</span></li>
+          <li><span class="pt">OMC</span><span class="en">WTO</span></li>
+          <li>UCDP/PRIO</li>
+          <li><span class="pt">Banco Mundial</span><span class="en">World Bank</span></li>
+        </ul>
+        <p style="font-size:13px;color:var(--muted);margin-top:10px"><span class="pt">Licenças e método ficam visíveis na página “Fontes e método”.</span><span class="en">Licenses and method are visible on the “Sources and method” page.</span></p>
+      </div>
+    </div>
+
+    <h4 style="font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 12px"><span class="pt">Regras que sigo no projeto</span><span class="en">Rules I follow in the project</span></h4>
+    <div class="rules">
+      <div class="rule"><b><span class="pt">Só dado real</span><span class="en">Real data only</span></b><span class="pt">Com fonte e data. Nenhum número inventado, nem em exemplo de tela.</span><span class="en">With source and date. No invented numbers, not even in interface examples.</span></div>
+      <div class="rule"><b><span class="pt">Denominador sempre dito</span><span class="en">Denominator always stated</span></b><span class="pt">Participação diz sobre o quê é calculada. Mudança de participação em pontos percentuais.</span><span class="en">Every share says what it is calculated over. Change in share in percentage points.</span></div>
+      <div class="rule"><b><span class="pt">Interpretação não vira fato</span><span class="en">Interpretation is not fact</span></b><span class="pt">Sem nota “boa ou ruim” entre países, só medidas com fonte.</span><span class="en">No “good or bad” scores between countries, only measures with sources.</span></div>
+      <div class="rule"><b><span class="pt">Decisão registrada</span><span class="en">Decisions on record</span></b><span class="pt">Cada escolha relevante ganha uma entrada com o motivo, para o projeto poder ser retomado.</span><span class="en">Each relevant choice gets an entry with its reason, so the project can be picked up again.</span></div>
+    </div>
+
+    <div class="stack" aria-label="Stack">
+      <span class="chip">Python 3.9</span><span class="chip">pytest</span><span class="chip">GitHub Actions</span><span class="chip">GitHub Pages</span>
+      <span class="chip">globe.gl</span><span class="chip">ECharts</span><span class="chip">HTML/JS <span class="pt">sem build</span><span class="en">no build</span></span><span class="chip">CSP + SRI</span>
+    </div>
+    <div class="links" style="margin:22px 0 0">
+      <a class="link main" href="https://lcgalera.github.io/rotzx/" target="_blank" rel="noopener"><span class="pt">Abrir o atlas ↗</span><span class="en">Open the atlas ↗</span></a>
+      <a class="link" href="https://github.com/lcgalera/rotzx" target="_blank" rel="noopener"><span class="pt">Código no GitHub ↗</span><span class="en">Code on GitHub ↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <div class="sec-h"><h2><span class="pt">Experiência</span><span class="en">Experience</span></h2><span class="sub"><span class="pt">2020 até hoje</span><span class="en">2020 to today</span></span></div>
+
+  <div class="job">
+    <div class="when"><span class="pt">mar/2026 – atual</span><span class="en">Mar 2026 – present</span></div>
+    <div>
+      <h3><span class="pt">Analista de Contratos Pleno</span><span class="en">Mid-level Contracts Analyst</span><span class="tag"><span class="pt">atual</span><span class="en">current</span></span></h3>
+      <div class="org">Maurizio &amp; CIA</div>
+      <ul>
+        <li><span class="pt">Gestão de contratos guarda-chuva com concessionárias de energia em âmbito nacional: obrigações, prazos e volumes contratados.</span><span class="en">Management of umbrella contracts with electric utilities nationwide: obligations, deadlines and contracted volumes.</span></li>
+        <li><span class="pt">Conciliação de dados contratuais e operacionais para achar divergências econômico-financeiras e manter a informação rastreável.</span><span class="en">Reconciliation of contractual and operational data to find economic and financial discrepancies and keep information traceable.</span></li>
+        <li><span class="pt">Acompanhamento do consumo por contrato e apoio à recuperação de volumes, com follow-up de pedidos e documentação de baixo consumo junto às concessionárias.</span><span class="en">Consumption tracking per contract and support for volume recovery, following up on orders and low-consumption documentation with the utilities.</span></li>
+        <li><span class="pt">Dashboards, relatórios e automações em Excel, SQL, Python e Power BI para reduzir trabalho manual.</span><span class="en">Dashboards, reports and automations in Excel, SQL, Python and Power BI to reduce manual work.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when"><span class="pt">dez/2024 – mar/2026</span><span class="en">Dec 2024 – Mar 2026</span></div>
+    <div>
+      <h3><span class="pt">Assistente de Vendas</span><span class="en">Sales Assistant</span></h3>
+      <div class="org">Maurizio &amp; CIA</div>
+      <ul>
+        <li><span class="pt">Controle de contratos e pedidos corporativos de concessionárias do setor de energia, incluindo faturas e informações contratuais.</span><span class="en">Tracking of corporate contracts and orders from energy-sector utilities, including invoices and contractual information.</span></li>
+        <li><span class="pt">Análise de indicadores comerciais e organização de informação para planejamento de vendas e acompanhamento da produção.</span><span class="en">Analysis of commercial KPIs and organization of information for sales planning and production monitoring.</span></li>
+        <li><span class="pt">Automação de relatórios e rotinas para agilizar conferências de dados e o acompanhamento operacional.</span><span class="en">Automation of reports and routines to speed up data checks and operational follow-up.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when"><span class="pt">ago – set/2024</span><span class="en">Aug – Sep 2024</span></div>
+    <div>
+      <h3><span class="pt">Analista de Conteúdo (freelance)</span><span class="en">Content Analyst (freelance)</span></h3>
+      <div class="org">Flipside</div>
+      <ul>
+        <li><span class="pt">Curadoria de conteúdo de mais de 30 empresas no evento Mind The Sec, com atuação como moderador e palestrante.</span><span class="en">Content curation for over 30 companies at the Mind The Sec event, acting as moderator and panelist.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when"><span class="pt">fev/2023 – jul/2024</span><span class="en">Feb 2023 – Jul 2024</span></div>
+    <div>
+      <h3><span class="pt">Assistente Administrativo de Vendas, área de dados</span><span class="en">Sales Administrative Assistant, Data</span></h3>
+      <div class="org">CASIO Brasil</div>
+      <ul>
+        <li><span class="pt">Análise de vendas de instrumentos musicais no Brasil com SQL (ERP TOTVS), Power BI, Excel e Salesforce.</span><span class="en">Analysis of musical instrument sales in Brazil using SQL (TOTVS ERP), Power BI, Excel and Salesforce.</span></li>
+        <li><span class="pt">Consolidação de dados e relatórios para equipes do Brasil e do Japão.</span><span class="en">Data consolidation and reports for teams in Brazil and Japan.</span></li>
+        <li><span class="pt">Apoio à definição de metas e ao planejamento comercial com base no histórico de vendas e nas condições de mercado.</span><span class="en">Support for goal setting and commercial planning based on sales history and market conditions.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when"><span class="pt">fev/2022 – fev/2023</span><span class="en">Feb 2022 – Feb 2023</span></div>
+    <div>
+      <h3><span class="pt">Estagiário de Planejamento de Vendas</span><span class="en">Sales Planning Intern</span></h3>
+      <div class="org">CASIO Brasil</div>
+      <ul>
+        <li><span class="pt">Acompanhamento de vendas, estoque e compras no Brasil e na América Latina, com reporte para equipes do Brasil e do Japão.</span><span class="en">Tracking of sales, inventory and purchasing in Brazil and Latin America, reporting to teams in Brazil and Japan.</span></li>
+        <li><span class="pt">Apoio ao planejamento de importação e à definição de quantidades para atender à demanda comercial, com Excel e Salesforce.</span><span class="en">Support for import planning and quantity definition to meet commercial demand, using Excel and Salesforce.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when"><span class="pt">nov/2020 – jan/2022</span><span class="en">Nov 2020 – Jan 2022</span></div>
+    <div>
+      <h3><span class="pt">Analista de Clientes (consignado)</span><span class="en">Client Analyst (payroll-deductible loans)</span></h3>
+      <div class="org">LpCred</div>
+      <ul>
+        <li><span class="pt">Análise e organização de documentação de clientes para empréstimos consignados, pessoais e renegociações.</span><span class="en">Analysis and organization of client documentation for payroll-deductible loans, personal loans and renegotiations.</span></li>
+        <li><span class="pt">Apoio a propostas com C6 Bank, Bradesco, BMG e Daycoval, encaminhando informações ao time comercial.</span><span class="en">Support for proposals with C6 Bank, Bradesco, BMG and Daycoval, forwarding information to the sales team.</span></li>
+        <li><span class="pt">Acompanhamento de pós-venda para dar continuidade às operações.</span><span class="en">After-sales tracking to keep operations moving.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="competencias">
+  <div class="sec-h"><h2><span class="pt">Competências</span><span class="en">Skills</span></h2></div>
+  <div class="skills">
+    <div>
+      <h3><span class="pt">Ferramentas</span><span class="en">Tools</span></h3>
+      <div class="chips"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Power BI</span><span class="chip"><span class="pt">Excel avançado</span><span class="en">Advanced Excel</span></span><span class="chip">ETL</span><span class="chip">TOTVS ERP</span><span class="chip">Salesforce</span><span class="chip">Asana</span><span class="chip">Notion</span></div>
+    </div>
+    <div>
+      <h3><span class="pt">Atuação</span><span class="en">Focus areas</span></h3>
+      <div class="chips">
+        <span class="chip"><span class="pt">Análise de dados e indicadores</span><span class="en">Data and KPI analysis</span></span>
+        <span class="chip"><span class="pt">Gestão e auditoria de contratos</span><span class="en">Contract management and auditing</span></span>
+        <span class="chip"><span class="pt">Conciliação e qualidade de dados</span><span class="en">Reconciliation and data quality</span></span>
+        <span class="chip"><span class="pt">Análise financeira e comercial</span><span class="en">Financial and commercial analysis</span></span>
+        <span class="chip"><span class="pt">Compliance e controles</span><span class="en">Compliance and controls</span></span>
+        <span class="chip"><span class="pt">Automação de processos</span><span class="en">Process automation</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="formacao">
+  <div class="sec-h"><h2><span class="pt">Formação e registros</span><span class="en">Education and registrations</span></h2></div>
+  <div class="edu">
+    <div><h3><span class="pt">Bacharelado em Ciências Econômicas</span><span class="en">Bachelor’s Degree in Economics</span></h3><p>UNIP</p><p class="y">2020 – 2023</p></div>
+    <div><h3><span class="pt">Técnico em Administração</span><span class="en">Technical Diploma in Business Administration</span></h3><p>ETEC, Centro Paula Souza</p><p class="y">2017 – 2019</p></div>
+    <div><h3><span class="pt">Prevenção à Lavagem de Dinheiro e ao Financiamento do Terrorismo</span><span class="en">Anti-Money Laundering and Counter-Terrorist Financing</span></h3><p>Enap</p><p class="y">dez/2025</p></div>
+    <div><h3><span class="pt">Registro profissional</span><span class="en">Professional registration</span></h3><p><span class="pt">Economista no CORECON-SP nº 39.100. Auxiliar da Justiça no TJSP, na área de Economia.</span><span class="en">Economist registered with CORECON-SP No. 39.100. Court-appointed auxiliary at the São Paulo State Court (TJSP), in Economics.</span></p></div>
+    <div><h3><span class="pt">Idiomas</span><span class="en">Languages</span></h3><p><span class="pt">Inglês fluente. Espanhol A2, certificado pela Universidad de Salamanca.</span><span class="en">English fluent. Spanish A2, certified by Universidad de Salamanca.</span></p></div>
+    <div><h3><span class="pt">Cursos</span><span class="en">Courses</span></h3><p>Analytics Fundamentals, Preditiva Analytics (40h)</p><p><span class="pt">Inteligência Artificial e Cultura Digital, Fundação Bradesco (20h)</span><span class="en">Artificial Intelligence and Digital Culture, Fundação Bradesco (20h)</span></p></div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="sec-h"><h2><span class="pt">Contato</span><span class="en">Contact</span></h2></div>
+  <p class="prose"><span class="pt">Aberto a conversas sobre BI, FP&amp;A e inteligência comercial.</span><span class="en">Open to conversations about BI, FP&amp;A and commercial intelligence.</span></p>
+  <div class="contact">
+    <span class="addr" id="mail">lcfariagalera@gmail.com</span>
+    <button class="btn" id="copy"><span class="pt">Copiar e-mail</span><span class="en">Copy email</span></button>
+    <a class="link" href="https://www.linkedin.com/in/lucasfgalera" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="link" href="https://github.com/lcgalera" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</section>
+
+<footer><span class="pt">Dados do currículo conferidos em novembro de 2026. Os números do rotzx vêm do repositório do projeto (README e docs/PROJETO.md).</span><span class="en">Résumé details checked in November 2026. The rotzx figures come from the project repository (README and docs/PROJETO.md).</span></footer>
+
+</main>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  function setLang(l){
+    root.lang=l;
+    document.getElementById('lang-pt').setAttribute('aria-pressed',l==='pt');
+    document.getElementById('lang-en').setAttribute('aria-pressed',l==='en');
+    document.title=l==='pt'?'Lucas Galera Portfólio':'Lucas Galera Portfolio';
+    store('lg-lang',l);
+  }
+  var saved=store('lg-lang');
+  var guess=(navigator.language||'pt').toLowerCase().indexOf('pt')===0?'pt':'en';
+  setLang(saved==='en'||saved==='pt'?saved:guess);
+  document.getElementById('lang-pt').onclick=function(){setLang('pt')};
+  document.getElementById('lang-en').onclick=function(){setLang('en')};
+
+  var t=store('lg-theme');
+  if(t==='dark'||t==='light')root.setAttribute('data-theme',t);
+  document.getElementById('theme').onclick=function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    var n=dark?'light':'dark';
+    root.setAttribute('data-theme',n);store('lg-theme',n);
+  };
+
+  var btn=document.getElementById('copy');
+  btn.onclick=function(){
+    var txt=document.getElementById('mail').textContent;
+    function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('mail'));var s=getSelection();s.removeAllRanges();s.addRange(r)}
+    var done=function(){var p=btn.innerHTML;btn.textContent=root.lang==='pt'?'Copiado':'Copied';setTimeout(function(){btn.innerHTML=p},1500)};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,sel)}else{sel()}
+  };
+})();
+
+(function(){
+  var root=document.documentElement,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add('js');
+
+  /* barra de progresso + menu ativo */
+  var prog=document.getElementById('prog'),links=[].slice.call(document.querySelectorAll('nav a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function onScroll(){
+    var h=document.documentElement.scrollHeight-innerHeight;
+    prog.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';
+    var cur=-1;secs.forEach(function(el,i){if(el&&el.getBoundingClientRect().top<innerHeight*0.35)cur=i});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* revelar ao rolar (estado final garantido após 3s) */
+  var rvs=[].slice.call(document.querySelectorAll('.job,.proj,.rule,.metrics div,.skills>div,.edu>div,.contact,section .sec-h'));
+  rvs.forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--d',((i%4)*0.07)+'s')});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.matches('.metrics div'))count(e.target.querySelector('b'))}})},{threshold:.12});
+  rvs.forEach(function(el){io.observe(el)});
+  setTimeout(function(){rvs.forEach(function(el){el.classList.add('in')})},3000);
+
+  /* contadores */
+  function count(b){
+    if(!b||b.dataset.done)return;b.dataset.done=1;
+    var to=+b.dataset.count,from=b.dataset.from?+b.dataset.from:0,yr=b.dataset.year;
+    if(RM||(!to&&!yr))return;
+    var t0=performance.now(),D=1400;
+    (function f(t){
+      var k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);
+      if(yr){b.textContent=from+'–'+Math.round(1997+(2025-1997)*e)}
+      else b.textContent=Math.round(to*e);
+      if(k<1)requestAnimationFrame(f);
+    })(t0);
+  }
+
+  /* palavras que alternam */
+  var W={pt:['contratos','vendas','crédito','volumes','dados'],en:['contracts','sales','credit','volumes','data']};
+  var wi=0,w=document.getElementById('rotw');
+  if(!RM){setInterval(function(){
+    w.classList.add('out');
+    setTimeout(function(){wi=(wi+1)%5;w.textContent=W[root.lang==='en'?'en':'pt'][wi];w.classList.remove('out')},350);
+  },2200)}
+  new MutationObserver(function(){w.textContent=W[root.lang==='en'?'en':'pt'][wi]}).observe(root,{attributes:true,attributeFilter:['lang']});
+
+  /* globo: Brasil e seus parceiros (posições aproximadas de países, só ilustração) */
+  var cv=document.getElementById('globe'),cx=cv.getContext('2d'),S=0,dpr=Math.min(2,devicePixelRatio||1);
+  function size(){var r=cv.getBoundingClientRect();S=r.width;cv.width=S*dpr;cv.height=S*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+  size();addEventListener('resize',size);
+  var rad=Math.PI/180,BR=[-52,-14];
+  var P=[[104,35],[-98,39],[-64,-34],[5,52],[138,36],[78,22],[10,51],[25,-29],[127,37],[-75,4]];
+  var TILT=22*rad;
+  function xyz(lon,lat,rot,r){
+    var la=lat*rad,lo=(lon+rot)*rad;
+    var x=Math.cos(la)*Math.sin(lo),y=Math.sin(la),z=Math.cos(la)*Math.cos(lo);
+    var y2=y*Math.cos(TILT)-z*Math.sin(TILT),z2=y*Math.sin(TILT)+z*Math.cos(TILT);
+    return [x*r,y2*r,z2*r];
+  }
+  function slerp(a,b,s,lift){
+    var A=vec(a),B=vec(b),d=Math.acos(Math.max(-1,Math.min(1,A[0]*B[0]+A[1]*B[1]+A[2]*B[2])))||1e-6;
+    var k1=Math.sin((1-s)*d)/Math.sin(d),k2=Math.sin(s*d)/Math.sin(d),h=1+lift*Math.sin(Math.PI*s);
+    return [(A[0]*k1+B[0]*k2)*h,(A[1]*k1+B[1]*k2)*h,(A[2]*k1+B[2]*k2)*h];
+  }
+  function vec(p){var la=p[1]*rad,lo=p[0]*rad;return [Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+  function rotv(v,rot){var r=rot*rad,c=Math.cos(r),s=Math.sin(r);
+    var x=v[0]*c+v[2]*s,z=-v[0]*s+v[2]*c,y=v[1];
+    return [x,y*Math.cos(TILT)-z*Math.sin(TILT),y*Math.sin(TILT)+z*Math.cos(TILT)]}
+  function col(n){return getComputedStyle(root).getPropertyValue(n).trim()}
+  var visible=true;new IntersectionObserver(function(e){visible=e[0].isIntersecting}).observe(cv);
+  function draw(t){
+    var c=S/2,R=S*0.4,rot=-(t/1000)*7+60,acc=col('--accent'),och=col('--ochre'),rule=col('--rule-2');
+    cx.clearRect(0,0,S,S);
+    cx.lineWidth=1;cx.strokeStyle=rule;cx.globalAlpha=.6;cx.beginPath();cx.arc(c,c,R,0,7);cx.stroke();
+    cx.fillStyle=acc;
+    for(var lat=-75;lat<=75;lat+=10){var step=10/Math.max(.25,Math.cos(lat*rad));
+      for(var lon=-180;lon<180;lon+=step){var q=xyz(lon,lat,rot,R);if(q[2]>0){cx.globalAlpha=.12+.38*q[2]/R;cx.fillRect(c+q[0]-.8,c-q[1]-.8,1.6,1.6)}}}
+    P.forEach(function(d,i){
+      var prd=3.2,ph=(((t/1000)/prd)+i*0.37)%1.6;
+      var N=40,prev=null;
+      cx.lineWidth=1.2;
+      for(var k=0;k<=N;k++){
+        var s=k/N,v=rotv(slerp(BR,d,s,.28),rot),x=c+v[0]*R,y=c-v[1]*R;
+        if(prev&&v[2]>-0.05&&prev[2]>-0.05){
+          cx.globalAlpha=.28;cx.strokeStyle=acc;cx.beginPath();cx.moveTo(prev[0],prev[1]);cx.lineTo(x,y);cx.stroke();
+        }
+        prev=[x,y,v[2]];
+      }
+      for(var tr=0;tr<10;tr++){var s2=ph-tr*0.012;if(s2<0||s2>1)continue;
+        var v2=rotv(slerp(BR,d,s2,.28),rot);if(v2[2]<0)continue;
+        cx.globalAlpha=(1-tr/10)*.95;cx.fillStyle=och;cx.beginPath();cx.arc(c+v2[0]*R,c-v2[1]*R,2.6*(1-tr/14),0,7);cx.fill()}
+      var e=rotv(vec(d),rot);if(e[2]>0){var arr=ph>1&&ph<1.35?(1-(ph-1)/.35):0;
+        cx.globalAlpha=.9;cx.fillStyle=acc;cx.beginPath();cx.arc(c+e[0]*R,c-e[1]*R,2.2,0,7);cx.fill();
+        if(arr>0){cx.globalAlpha=arr*.6;cx.strokeStyle=och;cx.lineWidth=1.2;cx.beginPath();cx.arc(c+e[0]*R,c-e[1]*R,2+(1-arr)*12,0,7);cx.stroke()}}
+    });
+    var b=rotv(vec(BR),rot);
+    if(b[2]>0){var p=(t/900)%1;cx.globalAlpha=1;cx.fillStyle=och;cx.beginPath();cx.arc(c+b[0]*R,c-b[1]*R,4,0,7);cx.fill();
+      cx.globalAlpha=1-p;cx.strokeStyle=och;cx.lineWidth=1.5;cx.beginPath();cx.arc(c+b[0]*R,c-b[1]*R,4+p*16,0,7);cx.stroke()}
+    cx.globalAlpha=1;
+  }
+  if(RM){draw(2000)}else{(function loop(t){if(visible)draw(t);requestAnimationFrame(loop)})(0)}
+})();
+</script>
+
+</body>
+</html>
